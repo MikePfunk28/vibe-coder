@@ -1,0 +1,249 @@
+{
+  "name": "ai-assistant",
+  "displayName": "AI Assistant",
+  "description": "Advanced AI-powered coding assistant",
+  "version": "0.1.0",
+  "publisher": "ai-ide",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ai-assistant.inlineGeneration",
+        "title": "Inline Code Generation (Ctrl+K)",
+        "category": "AI Assistant",
+        "icon": "$(edit)"
+      },
+      {
+        "command": "ai-assistant.editSelection",
+        "title": "Edit Selection with AI (Ctrl+K)",
+        "category": "AI Assistant",
+        "icon": "$(edit)"
+      },
+      {
+        "command": "ai-assistant.openChat",
+        "title": "Open AI Chat (Ctrl+L)",
+        "category": "AI Assistant",
+        "icon": "$(comment-discussion)"
+      },
+      {
+        "command": "ai-assistant.generateCode",
+        "title": "Generate Code from Selection",
+        "category": "AI Assistant",
+        "icon": "$(code)"
+      },
+      {
+        "command": "ai-assistant.semanticSearch",
+        "title": "Semantic Search",
+        "category": "AI Assistant",
+        "icon": "$(search)"
+      },
+      {
+        "command": "ai-assistant.reasoning",
+        "title": "AI Reasoning",
+        "category": "AI Assistant",
+        "icon": "$(lightbulb)"
+      },
+      {
+        "command": "ai-assistant.openSearchDashboard",
+        "title": "Open Search & Dashboard",
+        "category": "AI Assistant",
+        "icon": "$(dashboard)"
+      },
+      {
+        "command": "ai-assistant.performUnifiedSearch",
+        "title": "Unified Search (Semantic + Web + RAG)",
+        "category": "AI Assistant",
+        "icon": "$(search-fuzzy)"
+      },
+      {
+        "command": "ai-assistant.insertCodeSnippet",
+        "title": "Insert Code Snippet",
+        "category": "AI Assistant"
+      },
+      {
+        "command": "ai-assistant.enhancedCopilot",
+        "title": "Enhanced Copilot with Multi-Model",
+        "category": "AI Assistant",
+        "icon": "$(copilot)"
+      },
+      {
+        "command": "ai-assistant.contextualChat",
+        "title": "Contextual Chat (#File, #Folder, #Problems)",
+        "category": "AI Assistant",
+        "icon": "$(comment-discussion)"
+      },
+      {
+        "command": "ai-assistant.autonomyMode",
+        "title": "Toggle Autonomy Mode (Autopilot/Supervised)",
+        "category": "AI Assistant",
+        "icon": "$(settings-gear)"
+      },
+      {
+        "command": "ai-assistant.multiModelCompletion",
+        "title": "Multi-Model Code Completion",
+        "category": "AI Assistant",
+        "icon": "$(multiple-windows)"
+      },
+      {
+        "command": "ai-assistant.checkCopilotStatus",
+        "title": "Check Copilot Status",
+        "category": "AI Assistant",
+        "icon": "$(info)"
+      }
+    ],
+    "views": {
+      "ai-assistant": [
+        {
+          "type": "webview",
+          "id": "ai-assistant.chatView",
+          "name": "AI Chat",
+          "when": "true"
+        },
+        {
+          "type": "webview",
+          "id": "ai-assistant.contextualChat",
+          "name": "Contextual Chat",
+          "when": "true"
+        },
+        {
+          "type": "webview",
+          "id": "ai-assistant.searchDashboard",
+          "name": "Search & Dashboard",
+          "when": "true"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "ai-assistant",
+          "title": "AI Assistant",
+          "icon": "$(robot)"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "ai-assistant.inlineGeneration",
+        "key": "ctrl+k",
+        "mac": "cmd+k",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ai-assistant.openChat",
+        "key": "ctrl+l",
+        "mac": "cmd+l"
+      },
+      {
+        "command": "ai-assistant.editSelection",
+        "key": "ctrl+k",
+        "mac": "cmd+k",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "ai-assistant.generateCode",
+        "key": "ctrl+shift+g",
+        "mac": "cmd+shift+g",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "ai-assistant.semanticSearch",
+        "key": "ctrl+shift+s",
+        "mac": "cmd+shift+s"
+      },
+      {
+        "command": "ai-assistant.reasoning",
+        "key": "ctrl+shift+r",
+        "mac": "cmd+shift+r"
+      },
+      {
+        "command": "ai-assistant.openSearchDashboard",
+        "key": "ctrl+shift+d",
+        "mac": "cmd+shift+d"
+      },
+      {
+        "command": "ai-assistant.performUnifiedSearch",
+        "key": "ctrl+shift+f",
+        "mac": "cmd+shift+f"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "ai-assistant.generateCode",
+          "when": "editorHasSelection",
+          "group": "ai-assistant"
+        },
+        {
+          "command": "ai-assistant.reasoning",
+          "group": "ai-assistant"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "ai-assistant.openChat",
+          "when": "view == ai-assistant.chatView",
+          "group": "navigation"
+        },
+        {
+          "command": "ai-assistant.openSearchDashboard",
+          "when": "view == ai-assistant.searchDashboard",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "AI Assistant",
+      "properties": {
+        "ai-assistant.autonomyMode": {
+          "type": "string",
+          "enum": ["supervised", "autopilot"],
+          "default": "supervised",
+          "description": "AI autonomy mode for code changes"
+        },
+        "ai-assistant.enhancedCopilot": {
+          "type": "boolean",
+          "default": false,
+          "description": "Enable enhanced Copilot with multi-model support"
+        },
+        "ai-assistant.backendUrl": {
+          "type": "string",
+          "default": "http://localhost:8000",
+          "description": "Backend service URL"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "npm run compile && node ./out/test/integration.test.js",
+    "test:unit": "mocha --require ts-node/register src/test/**/*.test.ts",
+    "test:integration": "npm run compile && node ./out/test/integration.test.js",
+    "test:all": "npm run test:unit && npm run test:integration",
+    "coverage": "nyc npm run test:unit"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "18.x",
+    "@types/mocha": "^10.0.6",
+    "@types/sinon": "^17.0.2",
+    "typescript": "^5.3.2",
+    "mocha": "^10.2.0",
+    "sinon": "^17.0.1",
+    "ts-node": "^10.9.2",
+    "nyc": "^15.1.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.2"
+  },
+  "extensionDependencies": [
+    "GitHub.copilot",
+    "GitHub.copilot-chat"
+  ]
+}

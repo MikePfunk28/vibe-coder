@@ -1,22 +1,30 @@
-
 @echo off
-echo Starting AI IDE with VSCode OSS foundation...
+echo ========================================
+echo   AI IDE - VS Code OSS with AI Features
+echo ========================================
 echo.
-echo Features available:
-echo - Complete VSCode functionality (editing, debugging, git, extensions)
-echo - Ctrl+K: Inline code generation (Cursor-style)
-echo - Ctrl+L: AI chat panel (Cursor-style)  
-echo - AI-powered autocomplete
-echo - Semantic code search
-echo - Multi-agent AI system
-echo - Web search integration
-echo - Advanced reasoning capabilities
+
+cd /d "%~dp0"
+
+echo 🚀 Launching AI IDE...
+echo Note: Make sure you have Node.js and Yarn installed
 echo.
-echo To test Cursor-level features:
-echo 1. Press Ctrl+K in any editor for inline code generation
-echo 2. Press Ctrl+L to open AI chat panel
-echo 3. Select code and press Ctrl+K to edit with AI
+
+REM Try to launch the AI IDE
+if exist "ai-ide-build\scripts\code.bat" (
+    cd ai-ide-build
+    call scripts\code.bat %*
+) else (
+    echo ❌ VSCode startup script not found
+    echo Please make sure ai-ide-build directory is properly set up
+    echo.
+    echo You can try:
+    echo 1. Running SETUP-AI-IDE.ps1 first
+    echo 2. Checking if ai-ide-build directory exists
+    pause
+    exit /b 1
+)
+
 echo.
-echo Starting AI IDE...
-cd /d "C:\Users\mikep\vibe-coder\ai-ide\ai-ide-build"
-node scripts/code.bat
+echo ✅ AI IDE should now be running!
+echo If it didn't start, please check the error messages above.

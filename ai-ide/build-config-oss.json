@@ -11,7 +11,7 @@
     "serverDataFolderName": ".ai-ide-server",
     "downloadUrl": "https://github.com/your-username/ai-ide",
     "updateUrl": "https://github.com/your-username/ai-ide/releases",
-    "webUrl": "https://ai-ide.dev",
+    "webUrl": "https://ai-ide.mikepfunk.com",
     "documentationUrl": "https://docs.ai-ide.dev"
   },
   "aiFeatures": {

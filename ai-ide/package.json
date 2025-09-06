@@ -5,10 +5,10 @@
   "main": "ai-ide-build/out/main.js",
   "author": "AI IDE Team",
   "license": "MIT",
-  "homepage": "https://github.com/your-username/ai-ide",
+  "homepage": "https://github.com/MikePfunk28/ai-ide",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/ai-ide.git"
+    "url": "https://github.com/MikePfunk28/ai-ide.git"
   },
   "keywords": [
     "ai",

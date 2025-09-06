@@ -792,7 +792,7 @@ Include the following information:
 - **GitHub Issues**: https://github.com/ai-ide/ai-ide/issues
 - **Discussions**: https://github.com/ai-ide/ai-ide/discussions
 - **Discord**: https://discord.gg/ai-ide
-- **Email**: support@ai-ide.dev
+- **Email**: support@ai-ide.mikepfunk.com
 
 ### Emergency Recovery
 

@@ -1,0 +1,125 @@
+{
+    "nameShort": "AI IDE",
+    "nameLong": "AI IDE - Advanced AI-Powered Development Environment",
+    "applicationName": "ai-ide",
+    "dataFolderName": ".ai-ide",
+    "serverDataFolderName": ".ai-ide-server",
+    "win32MutexName": "aiide",
+    "licenseName": "MIT",
+    "licenseUrl": "https://github.com/your-username/ai-ide/blob/main/LICENSE",
+    "serverLicenseUrl": "https://github.com/your-username/ai-ide/blob/main/LICENSE",
+    "serverGreeting": [
+        "Welcome to AI IDE Server!",
+        "",
+        "AI IDE is an advanced AI-powered development environment built on VSCode OSS.",
+        "Documentation: https://ai-ide.mikepfunk.com",
+        "License: https://github.com/your-username/ai-ide/blob/main/LICENSE"
+    ],
+    "serverLicense": [
+        "AI IDE is licensed under the MIT License.",
+        "",
+        "Copyright (c) 2025 AI IDE Team",
+        "",
+        "Permission is hereby granted, free of charge, to any person obtaining a copy",
+        "of this software and associated documentation files (the \"Software\"), to deal",
+        "in the Software without restriction, including without limitation the rights",
+        "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+        "copies of the Software, and to permit persons to whom the Software is",
+        "furnished to do so, subject to the following conditions:",
+        "",
+        "The above copyright notice and this permission notice shall be included in all",
+        "copies or substantial portions of the Software."
+    ],
+    "serverLicensePrompt": "AI IDE is licensed under the MIT License. Do you agree to the terms?",
+    "serverApplicationName": "ai-ide-server",
+    "tunnelApplicationName": "ai-ide-tunnel",
+    "win32DirName": "AI IDE",
+    "win32NameVersion": "AI IDE",
+    "win32RegValueName": "AIIDE",
+    "win32x64AppId": "{{12345678-1234-1234-1234-123456789012}}",
+    "win32arm64AppId": "{{12345678-1234-1234-1234-123456789013}}",
+    "win32x64UserAppId": "{{12345678-1234-1234-1234-123456789014}}",
+    "win32arm64UserAppId": "{{12345678-1234-1234-1234-123456789015}}",
+    "win32AppUserModelId": "dev.ai-ide.app",
+    "win32ShellNameShort": "AI &IDE",
+    "win32TunnelServiceMutex": "aiide-tunnelservice",
+    "win32TunnelMutex": "aiide-tunnel",
+    "darwinBundleIdentifier": "dev.ai-ide.app",
+    "linuxIconName": "ai-ide",
+    "licenseFileName": "LICENSE",
+    "reportIssueUrl": "https://github.com/your-username/ai-ide/issues/new",
+    "nodejsRepository": "https://nodejs.org",
+    "urlProtocol": "ai-ide",
+    "webviewContentExternalBaseUrlTemplate": "https://{{uuid}}.ai-ide-cdn.net/ai-ide/out/vs/workbench/contrib/webview/browser/pre/",
+    "aiIdeConfig": {
+        "enableAI": true,
+        "enableWebSearch": true,
+        "enablePlaywright": true,
+        "enableMultiAgent": true,
+        "enableSemanticSearch": true,
+        "enableRAG": true,
+        "defaultAIProvider": "lm-studio",
+        "backendPort": 8000
+    },
+    "extensionsGallery": {
+        "serviceUrl": "https://open-vsx.org/vscode/gallery",
+        "itemUrl": "https://open-vsx.org/vscode/item",
+        "resourceUrlTemplate": "https://open-vsx.org/vscode/asset/{publisher}/{name}/{version}/Microsoft.VisualStudio.Code.WebResources/{path}",
+        "controlUrl": "https://open-vsx.org/vscode/unpkg/{publisher}/{name}/{version}/extension/package.json"
+    },
+    "extensionRecommendations": {
+        "ai-assistant": {
+            "recommendations": [
+                "ai-ide.ai-assistant",
+                "ai-ide.ai-chat",
+                "ai-ide.ai-web-search"
+            ]
+        }
+    },
+    "builtInExtensions": [{
+            "name": "ms-vscode.js-debug-companion",
+            "version": "1.1.2",
+            "sha256": "e034b8b41beb4e97e02c70f7175bd88abe66048374c2bd629f54bb33354bc2aa",
+            "repo": "https://github.com/microsoft/vscode-js-debug-companion"
+        },
+        {
+            "name": "ms-vscode.js-debug",
+            "version": "1.85.0",
+            "sha256": "85a97d373a6f92359f5db7bfc5a2fa6c5763b22c6ad07c962dfe32c84a079f3b",
+            "repo": "https://github.com/microsoft/vscode-js-debug"
+        },
+        {
+            "name": "ms-vscode.vscode-js-profile-table",
+            "version": "1.0.8",
+            "sha256": "ca30069e21fbf576b49638ff8ff7c316b028c2faca924c23526737c65b8762bf",
+            "repo": "https://github.com/microsoft/vscode-js-profile-visualizer"
+        },
+        {
+            "name": "ai-ide.ai-assistant",
+            "version": "1.0.0",
+            "repo": "https://github.com/your-username/ai-ide/extensions/ai-assistant",
+            "extensionLocation": "./extensions/ai-assistant"
+        },
+        {
+            "name": "ai-ide.ai-chat",
+            "version": "1.0.0",
+            "repo": "https://github.com/your-username/ai-ide/extensions/ai-chat",
+            "extensionLocation": "./extensions/ai-chat"
+        },
+        {
+            "name": "ai-ide.ai-web-search",
+            "version": "1.0.0",
+            "repo": "https://github.com/your-username/ai-ide/extensions/ai-web-search",
+            "extensionLocation": "./extensions/ai-web-search"
+        }
+    ],
+    "aiBranding": {
+        "primaryColor": "#4F46E5",
+        "secondaryColor": "#818CF8",
+        "accentColor": "#6366F1",
+        "logo": "resources/ai-ide-logo.png",
+        "website": "https://ai-ide.mikepfunk.com",
+        "documentation": "https://docs.ai-ide.dev",
+        "repository": "https://github.com/your-username/ai-ide"
+    }
+}

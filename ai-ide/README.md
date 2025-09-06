@@ -354,10 +354,10 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## 📞 Support
 
-- **Documentation**: [docs.ai-ide.dev](https://docs.ai-ide.dev)
+- **Documentation**: [docs.ai-ide.mikepfunk.com](https://docs.ai-ide.mikepfunk.com)
 - **Issues**: [GitHub Issues](https://github.com/your-username/ai-ide/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/your-username/ai-ide/discussions)
-- **Email**: support@ai-ide.dev
+- **Email**: support@ai-ide.mikepfunk.com
 
 ---
 

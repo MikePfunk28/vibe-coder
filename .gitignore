@@ -76,6 +76,7 @@ lm_studio_models/
 *.index
 embeddings/
 vector_db/
+.ai-ide/semantic_index.json
 
 # PocketFlow workflow data
 workflows/
@@ -5422,6 +5423,5 @@ dist-ssr
 *.sln
 *.sw?
 # AI IDE Working Directories (created by scripts)
-ai-ide/vscode-oss-working/
-ai-ide/ai-ide-standalone/
-ai-ide/vscode-oss.zip
+
+*.zip

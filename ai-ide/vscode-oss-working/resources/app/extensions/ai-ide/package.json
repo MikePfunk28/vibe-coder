@@ -1,0 +1,57 @@
+{
+  "publisher": "ai-ide",
+  "name": "ai-ide",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "description": "Transform VSCode into Cursor-like AI IDE",
+  "displayName": "AI IDE - Complete AI Features",
+  "categories": [
+    "Other",
+    "Machine Learning"
+  ],
+  "main": "./extension.js",
+  "version": "1.0.0",
+  "activationEvents": [
+    "*"
+  ],
+  "contributes": {
+    "menus": {
+      "editor/context": [
+        {
+          "command": "ai-ide.explain",
+          "when": "editorHasSelection",
+          "group": "ai-ide"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "ai-ide.generate",
+        "category": "AI IDE",
+        "title": "AI: Generate Code"
+      },
+      {
+        "command": "ai-ide.chat",
+        "category": "AI IDE",
+        "title": "AI: Open Chat"
+      },
+      {
+        "command": "ai-ide.explain",
+        "category": "AI IDE",
+        "title": "AI: Explain Code"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "ai-ide.generate",
+        "key": "ctrl+k",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "ai-ide.chat",
+        "key": "ctrl+l"
+      }
+    ]
+  }
+}

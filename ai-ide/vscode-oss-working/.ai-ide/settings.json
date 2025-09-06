@@ -1,0 +1,13 @@
+{
+    "ai-ide.defaultAIProvider":  "lm-studio",
+    "ai-ide.enableWebSearch":  true,
+    "ai-ide.enableSemanticSearch":  true,
+    "ai-ide.documentation":  "https://docs.ai-ide.dev",
+    "ai-ide.enableAI":  true,
+    "ai-ide.website":  "https://ai-ide.dev",
+    "ai-ide.enablePlaywright":  true,
+    "ai-ide.enableMultiAgent":  true,
+    "ai-ide.enableRAG":  true,
+    "ai-ide.backendPort":  8000,
+    "ai-ide.repository":  "https://github.com/your-username/ai-ide"
+}

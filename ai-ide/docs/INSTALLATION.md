@@ -46,7 +46,7 @@ brew install ai-ide
 #### Linux
 ```bash
 # Download and install via package manager
-curl -fsSL https://install.ai-ide.dev | bash
+curl -fsSL https://install.ai-ide.mikepfunk.com | bash
 ```
 
 ### Method 2: Manual Installation
@@ -368,11 +368,11 @@ agents:
 
 ### Getting Help
 
-- **Documentation**: https://ai-ide.dev/docs
+- **Documentation**: https://ai-ide.mikepfunk.com/docs
 - **GitHub Issues**: https://github.com/ai-ide/ai-ide/issues
 - **Discussions**: https://github.com/ai-ide/ai-ide/discussions
 - **Discord**: https://discord.gg/ai-ide
-- **Email Support**: support@ai-ide.dev
+- **Email Support**: support@ai-ide.mikepfunk.com
 
 ### Diagnostic Information
 

@@ -22,7 +22,7 @@ The AI IDE has been successfully rebranded with the following changes:
 ### 2. URL and Resource Changes
 - **downloadUrl**: Pointing to AI IDE repository
 - **updateUrl**: Pointing to AI IDE releases
-- **webUrl**: Pointing to ai-ide.dev
+- **webUrl**: Pointing to ai-ide.mikepfunk.com
 - **extensionsGallery**: Updated to use Open VSX
 - **serverGreeting**: Updated with AI IDE information
 - **serverLicense**: Updated with AI IDE license information

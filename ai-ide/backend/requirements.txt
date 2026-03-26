@@ -29,7 +29,7 @@ pinecone-client==2.2.2
 # Web scraping and automation
 playwright==1.40.0
 beautifulsoup4==4.12.2
-requests==2.31.0
+requests==2.33.0
 aiohttp==3.9.0
 selenium==4.15.0
 
